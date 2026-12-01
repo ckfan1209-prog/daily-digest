@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>每日新聞摘要｜2026-12-01</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f4ee; --paper:#fffdf7; --ink:#1a1b1f; --ink2:#55585f; --muted:#8a8d94;
+  --line:#e2ddd0; --accent:#b8321f; --chip:#efe9da;
+  --shadow:0 1px 2px rgba(25,20,10,.07),0 10px 30px rgba(25,20,10,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141518; --paper:#1e2024; --ink:#edeae2; --ink2:#b9bcc3; --muted:#8b8e96;
+    --line:#34363c; --accent:#ff7a66; --chip:#26282d;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px rgba(0,0,0,.4);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.dateline{border-bottom:1px solid var(--line);font-size:12.5px;color:var(--ink2)}
+.dateline .wrap{display:flex;justify-content:space-between;gap:8px;padding:9px 20px;flex-wrap:wrap}
+.masthead{padding:34px 0 4px}
+.masthead h1{font-family:"Noto Serif TC",serif;font-weight:900;
+  font-size:clamp(36px,6vw,56px);letter-spacing:.08em;margin:0}
+.masthead .sub{margin:10px 0 0;color:var(--ink2);font-size:14.5px;line-height:1.7;max-width:720px}
+.rule{border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);height:5px;margin:18px 0 4px}
+.stats{display:flex;flex-wrap:wrap;gap:6px 20px;padding:10px 0 2px;font-size:13px;color:var(--ink2)}
+.stats b{color:var(--ink)}
+.tabs{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:2px solid var(--ink);margin-top:12px}
+.tabs .wrap{display:flex;gap:4px;overflow-x:auto;padding:0 20px}
+.tabs a{padding:12px 14px;font-size:14px;font-weight:500;white-space:nowrap;color:var(--ink2);
+  border-bottom:3px solid transparent}
+.tabs a:hover{color:var(--ink)}
+section.cat{padding:30px 0 6px}
+.cat-head{display:flex;align-items:baseline;gap:10px;margin:0 0 16px}
+.cat-head h2{font-family:"Noto Serif TC",serif;font-size:24px;margin:0;letter-spacing:.05em}
+.cat-head .count{font-size:13px;color:var(--muted)}
+.cat-head .bar{flex:1;height:2px;background:var(--line);align-self:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px)}
+.thumb{position:relative;aspect-ratio:16/9;background:var(--chip);overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb.ph{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;
+  background:linear-gradient(135deg,var(--chip),var(--line))}
+.thumb.ph .emo{font-size:44px;filter:grayscale(.2)}
+.thumb.ph .src{font-size:12px;color:var(--muted);letter-spacing:.1em}
+.badge{position:absolute;top:10px;left:10px;background:rgba(15,15,15,.72);color:#fff;
+  font-size:11.5px;padding:4px 10px;border-radius:999px;backdrop-filter:blur(4px);letter-spacing:.05em}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.body h3{margin:0;font-size:16.5px;line-height:1.55;font-weight:700}
+.body h3 a:hover{color:var(--accent)}
+.body p{margin:0;font-size:13.5px;line-height:1.75;color:var(--ink2)}
+.meta{margin-top:auto;padding-top:8px;font-size:12px;color:var(--muted);
+  display:flex;justify-content:space-between;gap:8px}
+.meta .time{font-variant-numeric:tabular-nums}
+footer{border-top:1px solid var(--line);margin-top:36px;padding:22px 0 40px;
+  font-size:12.5px;color:var(--muted);line-height:1.8}
+footer a{text-decoration:underline}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="dateline"><div class="wrap">
+  <span>📅 <b>2026-12-01</b>（二）</span>
+  <span>由 Feedly 訂閱自動生成 · 圖片來自原文網站</span>
+</div></div>
+<div class="wrap">
+  <header class="masthead">
+    <h1>每日新聞摘要</h1>
+    <p class="sub">香港網絡安全成今日焦點：卓健醫療約30萬人資料遭未經授權查閱，政府同日推出18項強化網安措施；AI安全亦成全球話題，Anthropic押後新模型預訓練，密碼學界緊急應對AI破解加密的傳聞。恒指連升三日，但全月仍累跌近400點。</p>
+  </header>
+  <div class="rule"></div>
+  <div class="stats"><span>📰 新聞 <b>13</b></span><span>📊 財經 <b>14</b></span><span>💡 投資博客 <b>2</b></span><span>📱 3C <b>14</b></span><span>🤖 AI <b>13</b></span><span>合共 <b>56</b> 條</span></div>
+</div>
+<nav class="tabs"><div class="wrap"><a href="#News">📰 新聞</a><a href="#財經">📊 財經</a><a href="#Investment Blogger">💡 投資博客</a><a href="#3C">📱 3C</a><a href="#AI">🤖 AI</a></div></nav>
+<div class="wrap">
+<section class="cat" id="News">
+  <div class="cat-head"><h2>📰 新聞</h2><span class="count">13 條</span><span class="bar"></span></div>
+  <div class="grid">
+    <article class="card">
+      <a class="thumb" href="https://hk.news.yahoo.com/%E5%8D%93%E5%81%A5%E9%86%AB%E7%99%82%E8%B3%87%E6%96%99%E5%BA%AB%E9%83%A8%E5%88%86%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E6%9F%A5%E9%96%B1-%E7%A7%81%E9%9A%B1%E7%BD%B2-%E5%88%9D%E6%AD%A5%E5%BD%B1%E9%9F%BF%E7%B4%8430%E8%90%AC%E4%BA%BA-%E4%B8%8D%E5%8C%85%E5%90%AB%E5%81%A5%E5%BA%B7%E8%B3%87%E6%96%99-155424266.html" target="_blank" rel="noopener"><img src="img/20261201/cdbb3f6b7b81.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📰</div><div class=\'src\'>Yahoo! 新聞 - 港聞</div>';" />
+        <span class="badge">Yahoo! 新聞 - 港聞</span></a>
+      <div class="body">
+        <h3><a href="https://hk.news.yahoo.com/%E5%8D%93%E5%81%A5%E9%86%AB%E7%99%82%E8%B3%87%E6%96%99%E5%BA%AB%E9%83%A8%E5%88%86%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E6%9F%A5%E9%96%B1-%E7%A7%81%E9%9A%B1%E7%BD%B2-%E5%88%9D%E6%AD%A5%E5%BD%B1%E9%9F%BF%E7%B4%8430%E8%90%AC%E4%BA%BA-%E4%B8%8D%E5%8C%85%E5%90%AB%E5%81%A5%E5%BA%B7%E8%B3%87%E6%96%99-155424266.html" target="_blank" rel="noopener">卓健醫療資料庫部分個人資料遭未經授權查閱　私隱署：初步影響約30萬人</a></h3>
+        <p>卓健醫療一個資料庫內部分個人資料遭未經授權查閱，包括姓名、出生日期、身份證號碼及電話號碼，私隱署初步指可能影響約30萬人，但不包含健康資料。醫衞局已即時暫停卓健醫療連接醫健通系統，衞生署要求四星期內提交調查報告。</p>
+        <div class="meta"><span>Yahoo! 新聞 - 港聞</span><span class="time">11-30 23:54</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://hk.news.yahoo.com/%E6%94%BF%E5%BA%9C%E6%8E%A8%E5%87%BA18%E9%A0%85%E5%8A%A0%E5%BC%B7%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E6%8E%AA%E6%96%BD-%E7%82%BA%E6%94%BF%E5%BA%9C%E9%83%A8%E9%96%80%E5%8F%8A%E4%B8%AD%E5%B0%8F%E4%BC%81ai%E4%BF%9D%E5%AE%89%E6%8E%83%E6%8F%8F-110923545.html" target="_blank" rel="noopener"><img src="img/20261201/20ff65d772d2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📰</div><div class=\'src\'>Yahoo! 新聞 - 港聞</div>';" />
+        <span class="badge">Yahoo! 新聞 - 港聞</span></a>
+      <div class="body">
+        <h3><a href="https://hk.news.yahoo.com/%E6%94%BF%E5%BA%9C%E6%8E%A8%E5%87%BA18%E9%A0%85%E5%8A%A0%E5%BC%B7%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E6%8E%AA%E6%96%BD-%E7%82%BA%E6%94%BF%E5%BA%9C%E9%83%A8%E9%96%80%E5%8F%8A%E4%B8%AD%E5%B0%8F%E4%BC%81ai%E4%BF%9D%E5%AE%89%E6%8E%83%E6%8F%8F-110923545.html" target="_blank" rel="noopener">政府推出18項加強網絡安全措施　為政府部門及中小企提供AI保安掃描</a></h3>
+        <p>本港近月接連發生黑客入侵及資料外洩事故，政府推出四大範疇18項強化網絡安全措施，下月起為政府部門及中小企提供免費AI保安掃描，並擬修例引入強制通報及行政罰款。</p>
+        <div class="meta"><span>Yahoo! 新聞 - 港聞</span><span class="time">11-30 19:09</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://hk.news.yahoo.com/%E7%B6%B2%E7%B4%84%E8%BB%8A-%E4%BA%BA%E7%89%8C-%E5%8D%B3%E6%97%A5%E8%B5%B7%E6%8E%A5%E5%8F%97%E7%94%B3%E8%AB%8B-%E8%87%B3%E9%A6%96%E6%97%A5%E4%B8%8B%E5%8D%885%E6%99%82%E6%8E%A5%E7%8D%B2%E7%B4%843300%E5%AE%97%E7%94%B3%E8%AB%8B-152225876.html" target="_blank" rel="noopener"><img src="img/20261201/2028b0ff1738.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📰</div><div class=\'src\'>Yahoo! 新聞 - 港聞</div>';" />
+        <span class="badge">Yahoo! 新聞 - 港聞</span></a>
+      <div class="body">
+        <h3><a href="https://hk.news.yahoo.com/%E7%B6%B2%E7%B4%84%E8%BB%8A-%E4%BA%BA%E7%89%8C-%E5%8D%B3%E6%97%A5%E8%B5%B7%E6%8E%A5%E5%8F%97%E7%94%B3%E8%AB%8B-%E8%87%B3%E9%A6%96%E6%97%A5%E4%B8%8B%E5%8D%885%E6%99%82%E6%8E%A5%E7%8D%B2%E7%B4%843300%E5%AE%97%E7%94%B3%E8%AB%8B-152225876.html" target="_blank" rel="noopener">網約車「人牌」即日起接受申請　首日下午5時接獲約3300宗申請</a></h3>
+        <p>網約車駕駛許可證周一起接受申請，首日截至下午5時接獲約3300宗申請。運輸署提醒申請並非先到先得，持有效正式的士駕駛執照者毋須再考筆試，可直接申請。</p>
+        <div class="meta"><span>Yahoo! 新聞 - 港聞</span><span class="time">11-30 23:22</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://hk.news.yahoo.com/%E7%A7%81%E9%9A%B1%E5%B0%88%E5%93%A1%E5%85%AC%E7%BD%B2%E6%88%AA%E8%87%B3%E5%91%A8%E6%97%A5%E6%8E%A5%E7%8D%B2339%E5%AE%97%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E4%BA%8B%E6%95%85-%E6%8C%89%E5%B9%B4%E6%80%A5%E5%8D%875%E6%88%90-%E5%BC%B5%E6%9B%BC%E7%90%B3%E5%A0%B1%E9%81%93-101147543.html" target="_blank" rel="noopener"><img src="img/20261201/7df3c9bd649e.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📰</div><div class=\'src\'>Yahoo! 新聞 - 港聞</div>';" />
+        <span class="badge">Yahoo! 新聞 - 港聞</span></a>
+      <div class="body">
+        <h3><a href="https://hk.news.yahoo.com/%E7%A7%81%E9%9A%B1%E5%B0%88%E5%93%A1%E5%85%AC%E7%BD%B2%E6%88%AA%E8%87%B3%E5%91%A8%E6%97%A5%E6%8E%A5%E7%8D%B2339%E5%AE%97%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E4%BA%8B%E6%95%85-%E6%8C%89%E5%B9%B4%E6%80%A5%E5%8D%875%E6%88%90-%E5%BC%B5%E6%9B%BC%E7%90%B3%E5%A0%B1%E9%81%93-101147543.html" target="_blank" rel="noopener">私隱專員公署截至周日接獲339宗資料外洩事故　按年急升5成</a></h3>
+        <p>私隱專員公署截至周日接獲339宗資料外洩事故，較去年同期增加逾五成，其中超過三分之一發生在今年10月之後。當局計劃修訂私隱條例，引入強制通報及行政罰款。</p>
+        <div class="meta"><span>Yahoo! 新聞 - 港聞</span><span class="time">11-30 19:16</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://hk.news.yahoo.com/%E8%94%A1%E5%A4%A9%E9%B3%B3%E7%A2%8E%E5%B1%8D%E6%A1%88-%E9%84%BA%E6%B8%AF%E6%99%BA-%E6%96%B9%E7%B5%90%E6%A1%88%E9%99%B3%E8%A9%9E-%E5%8D%B3%E4%BD%BF%E8%AC%80%E6%AE%BA%E8%A8%88%E5%8A%83%E5%AD%98%E5%9C%A8-%E9%84%BA%E6%B8%AF%E6%99%BA%E4%BA%A6%E7%84%A1%E4%BB%BD%E5%8F%83%E8%88%87-102823904.html" target="_blank" rel="noopener"><img src="img/20261201/e410681ab462.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📰</div><div class=\'src\'>Yahoo! 新聞 - 港聞</div>';" />
+        <span class="badge">Yahoo! 新聞 - 港聞</span></a>
+      <div class="body">
+        <h3><a href="https://hk.news.yahoo.com/%E8%94%A1%E5%A4%A9%E9%B3%B3%E7%A2%8E%E5%B1%8D%E6%A1%88-%E9%84%BA%E6%B8%AF%E6%99%BA-%E6%96%B9%E7%B5%90%E6%A1%88%E9%99%B3%E8%A9%9E-%E5%8D%B3%E4%BD%BF%E8%AC%80%E6%AE%BA%E8%A8%88%E5%8A%83%E5%AD%98%E5%9C%A8-%E9%84%BA%E6%B8%AF%E6%99%BA%E4%BA%A6%E7%84%A1%E4%BB%BD%E5%8F%83%E8%88%87-102823904.html" target="_blank" rel="noopener">蔡天鳳碎屍案｜鄺港智一方結案陳詞：即使謀殺計劃存在　鄺港智亦無份參與</a></h3>
+        <p>鄺港智代表律師結案陳詞指，即使有謀殺計劃，鄺港智亦無份參與：他與蔡天鳳關係親密、支持賣出加多利山單位，又與對方合作做生意有盈利，並無證據顯示他參與買工具或預先安排逃走計劃。</p>
+        <div class="meta"><span>Yahoo! 新聞 - 港聞</span><span class="time">11-30 18:28</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://hk.news.yahoo.com/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E8%99%9F-%E6%9D%8E%E5%AE%B6%E8%B6%85%E7%A5%9D%E8%B3%80%E4%BB%BB%E5%8B%99%E5%9C%93%E6%BB%BF%E6%88%90%E5%8A%9F-%E8%94%A1%E8%8B%A5%E8%93%AE%E8%88%87%E5%B8%AB%E7%94%9F%E5%85%B1%E5%90%8C%E8%A6%8B%E8%AD%89-051224901.html" target="_blank" rel="noopener"><img src="img/20261201/dfaac479752e.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📰</div><div class=\'src\'>Yahoo! 新聞 - 港聞</div>';" />
+        <span class="badge">Yahoo! 新聞 - 港聞</span></a>
+      <div class="body">
+        <h3><a href="https://hk.news.yahoo.com/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E8%99%9F-%E6%9D%8E%E5%AE%B6%E8%B6%85%E7%A5%9D%E8%B3%80%E4%BB%BB%E5%8B%99%E5%9C%93%E6%BB%BF%E6%88%90%E5%8A%9F-%E8%94%A1%E8%8B%A5%E8%93%AE%E8%88%87%E5%B8%AB%E7%94%9F%E5%85%B1%E5%90%8C%E8%A6%8B%E8%AD%89-051224901.html" target="_blank" rel="noopener">神舟二十三號｜李家超祝賀任務圓滿成功　蔡若蓮與師生共同見證</a></h3>
+        <p>神舟二十三號載人飛行任務圓滿成功，三名航天員順利返回地球。行政長官李家超祝賀任務成功，讚揚港產航天員黎家盈完成在軌科研工作凱旋，為國家航天事業貢獻香港力量。</p>
+        <div class="meta"><span>Yahoo! 新聞 - 港聞</span><span class="time">11-30 13:12</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="https://news.google.com/rss/articles/CBMiowNBVV95cUxQMmQ4UmZqSE8xVXl2d3FBSFhXMjE5LVBXQ01BbHZ4a2UxV0dGZVpKdXVENlFJN0Vha1BKSVBvb2Y0ZTVFeDhuQ3lzNUZRVVVEbVN4Rjh3WFJiSTdkTXRheXplZEJTNlp3SGtlVXdiMjdXaXBVQmRwYThNaXVxWXdlMGhFOVRzUU9iUHR4S2hsbTIxanhEUkR1WmtSTGQ4N3hfU0xjb091b2d6MGV2NkIwMkxBUmkwY01KN1hTa3BNUjlFZVp1ZUdBZGJpMlJXNDhLOFI4QXVMV3g3RWlDbXNjUURIMFVTeWFwVlYtZTRqNjJ1NnZvTnE1VXpJMm80QWp1RjB6Y1RHaGRLR0FxWTU3c185cG5zdzlsZHpPZEV4Z18wYlNTUFVLSkhyZlBGQnRwOWdLVE52Z0xrd3kwejF2ZW1hQ2JsNC1lVWJfUmdRT0ZNT2dRRC00UGNlUXE3VWo0cEhZU2pfN0JsZVNnNlN4d2VySDNUZmJnVUs3Qi1QNUtSaHNNREtGSGVFcTVnWVpyOG1sa3R6aGk1OVRfcVVKMHRJQQ?oc=5" target="_blank" rel="noopener"><div class="emo">📰</div><div class="src">娛樂 - Google 新聞</div>
+        <span class="badge">娛樂 - Google 新聞</span></a>
+      <div class="body">
+        <h3><a href="https://news.google.com/rss/articles/CBMiowNBVV95cUxQMmQ4UmZqSE8xVXl2d3FBSFhXMjE5LVBXQ01BbHZ4a2UxV0dGZVpKdXVENlFJN0Vha1BKSVBvb2Y0ZTVFeDhuQ3lzNUZRVVVEbVN4Rjh3WFJiSTdkTXRheXplZEJTNlp3SGtlVXdiMjdXaXBVQmRwYThNaXVxWXdlMGhFOVRzUU9iUHR4S2hsbTIxanhEUkR1WmtSTGQ4N3hfU0xjb091b2d6MGV2NkIwMkxBUmkwY01KN1hTa3BNUjlFZVp1ZUdBZGJpMlJXNDhLOFI4QXVMV3g3RWlDbXNjUURIMFVTeWFwVlYtZTRqNjJ1NnZvTnE1VXpJMm80QWp1RjB6Y1RHaGRLR0FxWTU3c185cG5zdzlsZHpPZEV4Z18wYlNTUFVLSkhyZlBGQnRwOWdLVE52Z0xrd3kwejF2ZW1hQ2JsNC1lVWJfUmdRT0ZNT2dRRC00UGNlUXE3VWo0cEhZU2pfN0JsZVNnNlN4d2VySDNUZmJnVUs3Qi1QNUtSaHNNREtGSGVFcTVnWVpyOG1sa3R6aGk1OVRfcVVKMHRJQQ?oc=5" target="_blank" rel="noopener">西班牙大選右翼勝出變天　桑切斯落敗</a></h3>
+        <p>西班牙大選由右翼勝出，現任首相桑切斯連任失敗，人民黨料與極右呼聲黨組聯合政府。桑切斯已辭去工人社會黨總書記職務，為大選失利負責。</p>
+        <div class="meta"><span>娛樂 - Google 新聞</span><span class="time">11-30 02:46</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DdDBTNmtIb2NiQlNkbU05cGV5NmdWbkVwVXF2U01iaVg2MzFUZEYwdDZLa0ZtUEpmREZ1NUxXTnpfT2xFWjN3cjFhYVNscUNocmlKUFNhTE9ydzVXa19HS2ZYZ1E3eTTSAWxBVV95cUxPOGQ0NTlEdzh1a2ZlS2pIM3dKT3c2NDF2ekJpNVB4Y2JScHI5VTVNS2F3cXNDWHpWbzF2ekVXNm1RVEZ2NGJ6WmhEYzFqOFBrRWpJTjc3M3MzUEVZTGdxR2F5WmxhYnBxbUctMk0?oc=5" target="_blank" rel="noopener"><div class="emo">📰</div><div class="src">娛樂 - Google 新聞</div>
+        <span class="badge">娛樂 - Google 新聞</span></a>
+      <div class="body">
+        <h3><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DdDBTNmtIb2NiQlNkbU05cGV5NmdWbkVwVXF2U01iaVg2MzFUZEYwdDZLa0ZtUEpmREZ1NUxXTnpfT2xFWjN3cjFhYVNscUNocmlKUFNhTE9ydzVXa19HS2ZYZ1E3eTTSAWxBVV95cUxPOGQ0NTlEdzh1a2ZlS2pIM3dKT3c2NDF2ekJpNVB4Y2JScHI5VTVNS2F3cXNDWHpWbzF2ekVXNm1RVEZ2NGJ6WmhEYzFqOFBrRWpJTjc3M3MzUEVZTGdxR2F5WmxhYnBxbUctMk0?oc=5" target="_blank" rel="noopener">金正恩將訪華　中方首次定性為「國事訪問」</a></h3>
+        <p>朝鮮領導人金正恩將訪華，中方首次定性為「國事訪問」。韓媒指金正恩今午乘火車出發，明日抵華訪問兩天，料就中朝關係及共同關心問題交換意見。</p>
+        <div class="meta"><span>娛樂 - Google 新聞</span><span class="time">11-30 08:13</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://hk.news.yahoo.com/%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6%E7%B5%84%E7%B9%94%E5%85%A8%E9%AB%94%E5%A4%A7%E6%9C%83%E8%88%89%E8%A1%8C-%E5%85%A7%E5%AA%92%E6%8C%87%E5%B1%95%E7%8F%BE%E9%A6%99%E6%B8%AF-%E5%9C%8B%E5%85%A9%E5%88%B6-%E6%88%90%E5%8A%9F%E5%AF%A6%E8%B8%90-063900786.html" target="_blank" rel="noopener"><img src="img/20261201/1e50b75f1c53.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📰</div><div class=\'src\'>Yahoo! 新聞 - 港聞</div>';" />
+        <span class="badge">Yahoo! 新聞 - 港聞</span></a>
+      <div class="body">
+        <h3><a href="https://hk.news.yahoo.com/%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6%E7%B5%84%E7%B9%94%E5%85%A8%E9%AB%94%E5%A4%A7%E6%9C%83%E8%88%89%E8%A1%8C-%E5%85%A7%E5%AA%92%E6%8C%87%E5%B1%95%E7%8F%BE%E9%A6%99%E6%B8%AF-%E5%9C%8B%E5%85%A9%E5%88%B6-%E6%88%90%E5%8A%9F%E5%AF%A6%E8%B8%90-063900786.html" target="_blank" rel="noopener">國際刑警組織全體大會在香港揭幕</a></h3>
+        <p>國際刑警組織第94屆全體大會在香港舉行，今次是中國繼1995年及2017年在北京舉辦後首次在香港舉行，超過700人、來自160個成員的警隊及執法部門首長參與。</p>
+        <div class="meta"><span>Yahoo! 新聞 - 港聞</span><span class="time">11-30 14:39</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://hk.news.yahoo.com/%E5%B1%AF%E9%96%80%E5%B7%A5%E5%BB%88%E6%A3%9A%E6%9E%B6%E8%B5%B7%E7%81%AB-%E5%8B%9E%E5%B7%A5%E8%99%95%E6%93%AC%E5%90%91%E6%89%BF%E5%BB%BA%E5%95%86%E6%9C%AA%E7%A2%BA%E4%BF%9D%E5%9C%B0%E7%9B%A4%E6%B2%92%E4%BA%BA%E5%90%B8%E7%85%99%E6%8F%90%E6%8E%A7-131725910.html" target="_blank" rel="noopener"><img src="img/20261201/cd8685f26faa.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📰</div><div class=\'src\'>Yahoo! 新聞 - 港聞</div>';" />
+        <span class="badge">Yahoo! 新聞 - 港聞</span></a>
+      <div class="body">
+        <h3><a href="https://hk.news.yahoo.com/%E5%B1%AF%E9%96%80%E5%B7%A5%E5%BB%88%E6%A3%9A%E6%9E%B6%E8%B5%B7%E7%81%AB-%E5%8B%9E%E5%B7%A5%E8%99%95%E6%93%AC%E5%90%91%E6%89%BF%E5%BB%BA%E5%95%86%E6%9C%AA%E7%A2%BA%E4%BF%9D%E5%9C%B0%E7%9B%A4%E6%B2%92%E4%BA%BA%E5%90%B8%E7%85%99%E6%8F%90%E6%8E%A7-131725910.html" target="_blank" rel="noopener">屯門工廈棚架起火　勞工處擬向承建商提控</a></h3>
+        <p>屯門一座工廈的棚架上周六起火，勞工處擬向有關承建商未有採取所有合理步驟確保地盤內沒有人吸煙提出檢控，並即日起巡查設有大型棚架的樓宇維修地盤防火措施。</p>
+        <div class="meta"><span>Yahoo! 新聞 - 港聞</span><span class="time">11-30 21:17</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://hk.news.yahoo.com/%E9%BE%8D%E7%BF%94%E9%81%93%E5%85%A9%E8%BB%8A%E7%9B%B8%E6%92%9E-%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E4%B8%8B%E8%BB%8A%E6%9F%A5%E7%9C%8B%E6%83%85%E6%B3%81%E6%99%82%E9%81%AD%E5%8F%A6-%E7%9A%84%E5%A3%AB%E6%92%9E%E6%96%83-232141935.html" target="_blank" rel="noopener"><img src="img/20261201/54685d2fb548.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📰</div><div class=\'src\'>Yahoo! 新聞 - 港聞</div>';" />
+        <span class="badge">Yahoo! 新聞 - 港聞</span></a>
+      <div class="body">
+        <h3><a href="https://hk.news.yahoo.com/%E9%BE%8D%E7%BF%94%E9%81%93%E5%85%A9%E8%BB%8A%E7%9B%B8%E6%92%9E-%E7%9A%84%E5%A3%AB%E5%8F%B8%E6%A9%9F%E4%B8%8B%E8%BB%8A%E6%9F%A5%E7%9C%8B%E6%83%85%E6%B3%81%E6%99%82%E9%81%AD%E5%8F%A6-%E7%9A%84%E5%A3%AB%E6%92%9E%E6%96%83-232141935.html" target="_blank" rel="noopener">龍翔道兩車相撞　的士司機下車查看時遭另一的士撞斃</a></h3>
+        <p>龍翔道清晨發生致命車禍，一輛的士與電單車相撞後，74歲的士司機落車查看傷者，遭另一輛的士撞倒送院不治。警方拘捕一名28歲的士司機，涉嫌危險駕駛引致他人死亡。</p>
+        <div class="meta"><span>Yahoo! 新聞 - 港聞</span><span class="time">11-30 18:30</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://hk.news.yahoo.com/%E6%97%A5%E6%9C%AC%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E4%BA%8B%E6%95%85%E9%A0%BB%E7%94%9F-%E7%B4%99%E6%9C%AC%E5%AF%86%E7%A2%BC-%E8%A8%98%E4%BA%8B%E7%B0%BF-%E8%B3%A3%E6%96%B7%E5%B8%82-101222270.html" target="_blank" rel="noopener"><img src="img/20261201/e139b11afaa8.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📰</div><div class=\'src\'>Yahoo! 新聞 - 港聞</div>';" />
+        <span class="badge">Yahoo! 新聞 - 港聞</span></a>
+      <div class="body">
+        <h3><a href="https://hk.news.yahoo.com/%E6%97%A5%E6%9C%AC%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E4%BA%8B%E6%95%85%E9%A0%BB%E7%94%9F-%E7%B4%99%E6%9C%AC%E5%AF%86%E7%A2%BC-%E8%A8%98%E4%BA%8B%E7%B0%BF-%E8%B3%A3%E6%96%B7%E5%B8%82-101222270.html" target="_blank" rel="noopener">日本資料外洩事故頻生　紙本密碼「記事簿」賣斷市</a></h3>
+        <p>日本企業接連發生個人資料外洩事故，民眾轉向購買自我保護類商品；生活雜貨連鎖 Hands 部分商品近一個月銷售額按年升約五成，一款售價660日圓的紙本密碼簿更已售罄。</p>
+        <div class="meta"><span>Yahoo! 新聞 - 港聞</span><span class="time">11-30 18:12</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://hk.news.yahoo.com/%E6%97%85%E5%AE%A2%E6%95%B8%E5%AD%97%E6%8C%81%E7%BA%8C%E4%B8%8A%E5%8D%87-%E7%BE%85%E6%B7%91%E4%BD%A9-%E6%9C%83%E5%90%91%E4%B8%96%E7%95%8C%E5%B1%95%E7%A4%BA-%E9%A6%99%E6%B8%AF%E5%9B%9E%E4%BE%86%E4%BA%86-%E4%B8%94%E6%98%AF%E5%BC%B7%E5%8B%A2%E5%9B%9E%E6%AD%B8-042824574.html" target="_blank" rel="noopener"><img src="img/20261201/368e52bc84dd.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📰</div><div class=\'src\'>Yahoo! 新聞 - 港聞</div>';" />
+        <span class="badge">Yahoo! 新聞 - 港聞</span></a>
+      <div class="body">
+        <h3><a href="https://hk.news.yahoo.com/%E6%97%85%E5%AE%A2%E6%95%B8%E5%AD%97%E6%8C%81%E7%BA%8C%E4%B8%8A%E5%8D%87-%E7%BE%85%E6%B7%91%E4%BD%A9-%E6%9C%83%E5%90%91%E4%B8%96%E7%95%8C%E5%B1%95%E7%A4%BA-%E9%A6%99%E6%B8%AF%E5%9B%9E%E4%BE%86%E4%BA%86-%E4%B8%94%E6%98%AF%E5%BC%B7%E5%8B%A2%E5%9B%9E%E6%AD%B8-042824574.html" target="_blank" rel="noopener">旅客數字持續上升　羅淑佩：會向世界展示「香港回來了」且是強勢回歸</a></h3>
+        <p>文化體育及旅遊局局長羅淑佩表示，一連串「只在香港」活動令旅客樂而忘返，有信心訪港旅客數字持續增加；聖誕、新年倒數、農曆新年及特區成立30周年等盛事將接踵而來。</p>
+        <div class="meta"><span>Yahoo! 新聞 - 港聞</span><span class="time">11-30 12:28</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="cat" id="財經">
+  <div class="cat-head"><h2>📊 財經</h2><span class="count">14 條</span><span class="bar"></span></div>
+  <div class="grid">
+    <article class="card">
+      <a class="thumb ph" href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361130999" target="_blank" rel="noopener"><div class="emo">📊</div><div class="src">ETNet 新聞 - 精選新聞</div>
+        <span class="badge">ETNet 新聞 - 精選新聞</span></a>
+      <div class="body">
+        <h3><a href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361130999" target="_blank" rel="noopener">恒指三連升漲207點　全月累跌391點</a></h3>
+        <p>恒指昨日收報22,902點，升207點或0.9%，三連升，成交約3,200億元，為本月第二高；但全月仍累跌391點，連跌四個月。政府同日推出18項強化網絡安全措施。</p>
+        <div class="meta"><span>ETNet 新聞 - 精選新聞</span><span class="time">11-30 19:38</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN36120110" target="_blank" rel="noopener"><div class="emo">📊</div><div class="src">ETNet 新聞 - 精選新聞</div>
+        <span class="badge">ETNet 新聞 - 精選新聞</span></a>
+      <div class="body">
+        <h3><a href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN36120110" target="_blank" rel="noopener">美三大指數收市升　納指升1.4%，Anthropic急升近16%</a></h3>
+        <p>美股周一向上，科技股延續反彈，納指升1.4%，標指升0.65%，道指微升0.1%。Anthropic及多隻AI相關股份造好，成為大市主要升市動力；市場關注黃仁勳出席國會質詢。</p>
+        <div class="meta"><span>ETNet 新聞 - 精選新聞</span><span class="time">12-01 07:51</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361201993" target="_blank" rel="noopener"><div class="emo">📊</div><div class="src">ETNet 新聞 - 精選新聞</div>
+        <span class="badge">ETNet 新聞 - 精選新聞</span></a>
+      <div class="body">
+        <h3><a href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361201993" target="_blank" rel="noopener">北水淨流入52.96億元　買中芯沽騰訊</a></h3>
+        <p>北水昨日淨流入52.96億元，按日增加15.5%。淨買入最多依次為中芯、華虹及小米；淨賣出最多依次為騰訊及長飛光纖光纜。</p>
+        <div class="meta"><span>ETNet 新聞 - 精選新聞</span><span class="time">12-01 07:52</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361130553" target="_blank" rel="noopener"><div class="emo">📊</div><div class="src">ETNet 新聞 - 精選新聞</div>
+        <span class="badge">ETNet 新聞 - 精選新聞</span></a>
+      <div class="body">
+        <h3><a href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361130553" target="_blank" rel="noopener">「北向互換通」新增FDR007人民幣利率互換合約　首日名義本金逾50億人幣</a></h3>
+        <p>港交所旗下香港場外結算公司聯同中國外匯交易中心及銀行間市場清算所，在「北向互換通」下新增FDR007為參考利率的人民幣利率互換合約，業務推出首日累計交易42筆，名義本金逾50億人幣。</p>
+        <div class="meta"><span>ETNet 新聞 - 精選新聞</span><span class="time">11-30 18:44</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361130542" target="_blank" rel="noopener"><div class="emo">📊</div><div class="src">ETNet 新聞 - 精選新聞</div>
+        <span class="badge">ETNet 新聞 - 精選新聞</span></a>
+      <div class="body">
+        <h3><a href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361130542" target="_blank" rel="noopener">六福集團：有人於暗網兜售客戶記錄　已報警並委聘網安顧問調查</a></h3>
+        <p>六福集團發現暗網帖文聲稱可取得集團若干客戶記錄並兜售，未能確定客戶記錄有否外洩及資料類別，正委聘網絡安全顧問調查，並已向警方報告事件。</p>
+        <div class="meta"><span>ETNet 新聞 - 精選新聞</span><span class="time">11-30 18:20</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="https://readhub.cn/topic/8yUdkFC9dIo" target="_blank" rel="noopener"><div class="emo">📊</div><div class="src">Readhub</div>
+        <span class="badge">Readhub</span></a>
+      <div class="body">
+        <h3><a href="https://readhub.cn/topic/8yUdkFC9dIo" target="_blank" rel="noopener">年內港股IPO募資總額已突破4000億港元</a></h3>
+        <p>截至11月30日，今年以來港股市場共有127家公司完成IPO，按年增39.56%；募資總額約4,078億港元，按年增56.58%。A股龍頭加速赴港上市、基石投資者擴容及硬科技資產供給增加是三大特點。</p>
+        <div class="meta"><span>Readhub</span><span class="time">11-30 23:45</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="https://www.etnet.com.hk/www/tc/futures/news-article/20261130999/%E3%80%8A%E6%97%A5%E5%85%A5%E8%80%8C%E6%81%AF%E3%80%8B%E6%94%BF%E5%BA%9C%E6%8E%A8%E5%87%BA18%E6%8B%9B%E5%BC%B7%E5%8C%96%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%EF%BC%8C%E6%81%92%E6%8C%87%E4%B8%89%E9%80%A3%E5%8D%87%E6%BC%B2207%E9%BB%9E%E5%85%A8%E6%9C%88%E7%B4%AF%E8%B7%8C391%E9%BB%9E" target="_blank" rel="noopener"><div class="emo">📊</div><div class="src">經濟通（搜尋補充）</div>
+        <span class="badge">經濟通（搜尋補充）</span></a>
+      <div class="body">
+        <h3><a href="https://www.etnet.com.hk/www/tc/futures/news-article/20261130999/%E3%80%8A%E6%97%A5%E5%85%A5%E8%80%8C%E6%81%AF%E3%80%8B%E6%94%BF%E5%BA%9C%E6%8E%A8%E5%87%BA18%E6%8B%9B%E5%BC%B7%E5%8C%96%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%EF%BC%8C%E6%81%92%E6%8C%87%E4%B8%89%E9%80%A3%E5%8D%87%E6%BC%B2207%E9%BB%9E%E5%85%A8%E6%9C%88%E7%B4%AF%E8%B7%8C391%E9%BB%9E" target="_blank" rel="noopener">內地11月官方製造業PMI微升至49.4%　仍處收縮區</a></h3>
+        <p>內地11月官方製造業PMI微升至49.4%，符合預期，但仍處收縮區；高技術製造業連續22個月擴張。市場靜候政治局會議釋出政策信號。</p>
+        <div class="meta"><span>經濟通（搜尋補充）</span><span class="time">11-30 19:38</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="https://www.etnet.com.hk/www/tc/futures/news-article/20261130999/%E3%80%8A%E6%97%A5%E5%85%A5%E8%80%8C%E6%81%AF%E3%80%8B%E6%94%BF%E5%BA%9C%E6%8E%A8%E5%87%BA18%E6%8B%9B%E5%BC%B7%E5%8C%96%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%EF%BC%8C%E6%81%92%E6%8C%87%E4%B8%89%E9%80%A3%E5%8D%87%E6%BC%B2207%E9%BB%9E%E5%85%A8%E6%9C%88%E7%B4%AF%E8%B7%8C391%E9%BB%9E" target="_blank" rel="noopener"><div class="emo">📊</div><div class="src">經濟通（搜尋補充）</div>
+        <span class="badge">經濟通（搜尋補充）</span></a>
+      <div class="body">
+        <h3><a href="https://www.etnet.com.hk/www/tc/futures/news-article/20261130999/%E3%80%8A%E6%97%A5%E5%85%A5%E8%80%8C%E6%81%AF%E3%80%8B%E6%94%BF%E5%BA%9C%E6%8E%A8%E5%87%BA18%E6%8B%9B%E5%BC%B7%E5%8C%96%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%EF%BC%8C%E6%81%92%E6%8C%87%E4%B8%89%E9%80%A3%E5%8D%87%E6%BC%B2207%E9%BB%9E%E5%85%A8%E6%9C%88%E7%B4%AF%E8%B7%8C391%E9%BB%9E" target="_blank" rel="noopener">日圓兌美元逼近160心理關口　日央行長口頭干預強化12月加息預期</a></h3>
+        <p>日央行行長植田口頭干預匯市，強化日本央行12月加息預期，日圓兌美元逼近160心理關口。日本10月工業生產按月跌1.6%，差過預期；10月零售銷售按年升3.6%。</p>
+        <div class="meta"><span>經濟通（搜尋補充）</span><span class="time">11-30 19:38</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361130775" target="_blank" rel="noopener"><div class="emo">📊</div><div class="src">ETNet 新聞 - 焦點專題</div>
+        <span class="badge">ETNet 新聞 - 焦點專題</span></a>
+      <div class="body">
+        <h3><a href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361130775" target="_blank" rel="noopener">騰訊發佈AI原生語音助手Chatterfly　看好語音為下一代AI入口</a></h3>
+        <p>騰訊正式發佈AI原生語音助手Chatterfly，核心功能包括語音精準識別、說完即成稿及直接用語音下達任務。產品負責人表示，看好語音成為下一代AI入口，補齊騰訊AI生產力產品在語音入口上的布局。</p>
+        <div class="meta"><span>ETNet 新聞 - 焦點專題</span><span class="time">11-30 17:44</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361130920" target="_blank" rel="noopener"><div class="emo">📊</div><div class="src">ETNet 新聞 - 焦點專題</div>
+        <span class="badge">ETNet 新聞 - 焦點專題</span></a>
+      <div class="body">
+        <h3><a href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361130920" target="_blank" rel="noopener">商湯夥科技園成立國產智算中心生態聯盟　明年在港啟用首座Token工廠</a></h3>
+        <p>商湯與香港科技園宣布香港首個「算力＋生態」國產智算樞紐啟航，並成立「國產智算中心生態聯盟」。商湯預計2026年全年日均Token服務量實現25倍增長，香港項目明年啟用首座Token工廠。</p>
+        <div class="meta"><span>ETNet 新聞 - 焦點專題</span><span class="time">11-30 15:32</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361130249" target="_blank" rel="noopener"><div class="emo">📊</div><div class="src">ETNet 新聞 - 焦點專題</div>
+        <span class="badge">ETNet 新聞 - 焦點專題</span></a>
+      <div class="body">
+        <h3><a href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361130249" target="_blank" rel="noopener">摩根大通料AI交易明年再現高額回報</a></h3>
+        <p>摩根大通表示，AI持續供不應求，幾乎沒有跡象顯示已達周期峰值，例如庫存上升或產能過度擴張，預計AI交易在2027年再次產生高額正回報。</p>
+        <div class="meta"><span>ETNet 新聞 - 焦點專題</span><span class="time">11-30 16:06</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361130500" target="_blank" rel="noopener"><div class="emo">📊</div><div class="src">ETNet 新聞 - 焦點專題</div>
+        <span class="badge">ETNet 新聞 - 焦點專題</span></a>
+      <div class="body">
+        <h3><a href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361130500" target="_blank" rel="noopener">致富證券：信用市場對AI建設已重新定價　籲關注銀行持倉變動</a></h3>
+        <p>致富證券指出，市場對今輪AI建設熱潮的定價、尤其是相關債務與數據中心資產的信用定價可能存在明顯偏差，信用市場已經開始重新定價，而評級機構與部分資產估值尚未完全跟上。</p>
+        <div class="meta"><span>ETNet 新聞 - 焦點專題</span><span class="time">11-30 16:37</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361130883" target="_blank" rel="noopener"><div class="emo">📊</div><div class="src">ETNet 新聞 - 股票評論</div>
+        <span class="badge">ETNet 新聞 - 股票評論</span></a>
+      <div class="body">
+        <h3><a href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361130883" target="_blank" rel="noopener">12月加息非無懸念　四大變數或令聯儲局轉軚</a></h3>
+        <p>金價與美股上周五齊回升，主要受惠技術性超賣後反彈，金價全周累升約3.2%。文章提醒，12月加息並非無懸念，四大變數或令聯儲局轉軚，本周五美國公布11月非農數據前，金價料在3,550至3,800美元區間上落。</p>
+        <div class="meta"><span>ETNet 新聞 - 股票評論</span><span class="time">11-30 14:19</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361201966" target="_blank" rel="noopener"><div class="emo">📊</div><div class="src">ETNet 新聞 - 精選新聞</div>
+        <span class="badge">ETNet 新聞 - 精選新聞</span></a>
+      <div class="body">
+        <h3><a href="http://www.etnet.com.hk/www/tc/news/home_categorized_news_detail.php?newsid=ETN361201966" target="_blank" rel="noopener">優必選擬申請銀行信貸　總額不超過22億人幣</a></h3>
+        <p>優必選董事會決議擬申請銀行信貸不超過22億元人民幣，以支持業務擴展及其他營運資金需求，須待股東批准。信貸涉8間銀行，每間最高額度1億至5億元，具體條款以銀行實際審批為準。</p>
+        <div class="meta"><span>ETNet 新聞 - 精選新聞</span><span class="time">12-01 08:14</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="cat" id="Investment Blogger">
+  <div class="cat-head"><h2>💡 投資博客</h2><span class="count">2 條</span><span class="bar"></span></div>
+  <div class="grid">
+    <article class="card">
+      <a class="thumb" href="https://magicianyang.blogspot.com/feeds/5755233096457081771/comments/default" target="_blank" rel="noopener"><img src="img/20261201/b7068ec363c7.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>💡</div><div class=\'src\'>魔術師的伊謝爾倫日記</div>';" />
+        <span class="badge">魔術師的伊謝爾倫日記</span></a>
+      <div class="body">
+        <h3><a href="https://magicianyang.blogspot.com/feeds/5755233096457081771/comments/default" target="_blank" rel="noopener">魔術師資產配置（2026年11月結）</a></h3>
+        <p>11月壞消息盡出之下，由高息股、公用股及科技股組成的生活基金逆市微升0.33%，每單位收報247.82元，連升兩級進佔第一位；商品組合受金價回落拖累，大跌8.06%至247.60元，跌落第二位；以美股為主的沉船基金跌2.74%至246.47元，跌落第三位。</p>
+        <div class="meta"><span>魔術師的伊謝爾倫日記</span><span class="time">12-01 03:06</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="https://richman1958.blogspot.com/feeds/6666759144942874741/comments/default" target="_blank" rel="noopener"><div class="emo">💡</div><div class="src">阿B講股</div>
+        <span class="badge">阿B講股</span></a>
+      <div class="body">
+        <h3><a href="https://richman1958.blogspot.com/feeds/6666759144942874741/comments/default" target="_blank" rel="noopener">阿B講股：大象股價5年升2倍</a></h3>
+        <p>粗略估計，近5年匯豐控股股價上升203%（不計期間已收股息）。對比2022年中期業績與2026年中期業績，收入增加近五成至377億美元，除稅後利潤增加66.3%至153億美元；期間恢復每年派息四次、股息明顯增加，並果斷出售多項低回報非核心業務。</p>
+        <div class="meta"><span>阿B講股</span><span class="time">11-30 18:46</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="cat" id="3C">
+  <div class="cat-head"><h2>📱 3C</h2><span class="count">14 條</span><span class="bar"></span></div>
+  <div class="grid">
+    <article class="card">
+      <a class="thumb" href="https://www.newmobilelife.com/2026/12/01/ios-27-3-beta-health-siri/" target="_blank" rel="noopener"><img src="img/20261201/55e00c585a14.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📱</div><div class=\'src\'>流動日報</div>';" />
+        <span class="badge">流動日報</span></a>
+      <div class="body">
+        <h3><a href="https://www.newmobilelife.com/2026/12/01/ios-27-3-beta-health-siri/" target="_blank" rel="noopener">Apple發佈iOS 27.3 beta 3　Siri AI支援繁體中文</a></h3>
+        <p>Apple已向開發者發佈iOS 27.3 beta 3，包括重新設計的Health應用、擴展的Siri AI能力，以及針對iPhone Duo的新功能；Siri AI支援繁體中文，預計最快下星期推出RC版。</p>
+        <div class="meta"><span>流動日報</span><span class="time">12-01 00:11</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://www.newmobilelife.com/2026/11/30/apple-red-collection-2026-relaunch/" target="_blank" rel="noopener"><img src="img/20261201/15bde152d841.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📱</div><div class=\'src\'>流動日報</div>';" />
+        <span class="badge">流動日報</span></a>
+      <div class="body">
+        <h3><a href="https://www.newmobilelife.com/2026/11/30/apple-red-collection-2026-relaunch/" target="_blank" rel="noopener">Apple重推(RED)產品系列　HomePod mini 2與AirPods Max 2助抗愛滋</a></h3>
+        <p>Apple推出全新(RED)產品系列，包括HomePod mini 2及AirPods Max 2，以紀念世界愛滋病日及該計劃成立20周年。在暫停兩年後，Apple正式重新啟動這一舉措，部分收益助抗愛滋病。</p>
+        <div class="meta"><span>流動日報</span><span class="time">11-30 13:40</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="https://www.eprice.com.hk/mobile/talk/4544/228441/1" target="_blank" rel="noopener"><div class="emo">📱</div><div class="src">ePrice.HK 綜合新聞</div>
+        <span class="badge">ePrice.HK 綜合新聞</span></a>
+      <div class="body">
+        <h3><a href="https://www.eprice.com.hk/mobile/talk/4544/228441/1" target="_blank" rel="noopener">iPhone Duo內屏沿摺位裂開　傳蘋果改為維修優先，不再換新機</a></h3>
+        <p>蘋果首款摺疊手機iPhone Duo自10月23日開售以來，陸續有用家反映內屏沿摺位裂開，部分螢幕更出現光線。蘋果起初曾為部分受影響用家直接換機，據報隨着維修零件陸續到貨，現時會優先更換損壞零件。</p>
+        <div class="meta"><span>ePrice.HK 綜合新聞</span><span class="time">11-30 11:38</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="http://phone.cnmo.com/news/823609.html" target="_blank" rel="noopener"><div class="emo">📱</div><div class="src">CNMO科技-最新資訊</div>
+        <span class="badge">CNMO科技-最新資訊</span></a>
+      <div class="body">
+        <h3><a href="http://phone.cnmo.com/news/823609.html" target="_blank" rel="noopener">傳iPhone 18標準版工藝明顯縮水　或與18e共用方案</a></h3>
+        <p>博主爆料指，iPhone 18標準版在製造工藝層面或將出現較大幅度的縮減，並可能與iPhone 18e共享部分工藝方案；有意等待iPhone 18標準版的用家需密切關注後續消息。</p>
+        <div class="meta"><span>CNMO科技-最新資訊</span><span class="time">12-01 08:00</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="http://phone.cnmo.com/news/823605.html" target="_blank" rel="noopener"><div class="emo">📱</div><div class="src">CNMO科技-最新資訊</div>
+        <span class="badge">CNMO科技-最新資訊</span></a>
+      <div class="body">
+        <h3><a href="http://phone.cnmo.com/news/823605.html" target="_blank" rel="noopener">蘋果iPhone Air 2核心配置曝光：單揚聲器，屏幕沒有升級</a></h3>
+        <p>外媒消息指，第二代超薄手機iPhone Air 2預計補齊初代部分短板，包括增加第二顆4800萬像素後置鏡頭及換上容量略大的電池，但仍沿用單揚聲器方案，屏幕亦沒有升級，機身亦不會進一步變薄。</p>
+        <div class="meta"><span>CNMO科技-最新資訊</span><span class="time">12-01 06:45</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://www.newmobilelife.com/2026/12/01/wine-apple-silicon-native-rosetta/" target="_blank" rel="noopener"><img src="img/20261201/6bb87193a3ed.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📱</div><div class=\'src\'>流動日報</div>';" />
+        <span class="badge">流動日報</span></a>
+      <div class="body">
+        <h3><a href="https://www.newmobilelife.com/2026/12/01/wine-apple-silicon-native-rosetta/" target="_blank" rel="noopener">Wine原生支援Apple Silicon　Mac執行Windows軟件毋須再靠Rosetta 2</a></h3>
+        <p>Wine在11月30日的更新中加入macOS ARM64原生支援，採用Apple Silicon晶片的Mac可原生執行Wine，繼而執行Windows程式，毋須再透過Rosetta 2轉譯。Apple自2020年轉用自家晶片，經過多年等待，原生支援終於到位。</p>
+        <div class="meta"><span>流動日報</span><span class="time">12-01 00:19</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://www.newmobilelife.com/2026/12/01/whatsapp-drops-support-older-iphones/" target="_blank" rel="noopener"><img src="img/20261201/a79465dc82cb.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📱</div><div class=\'src\'>流動日報</div>';" />
+        <span class="badge">流動日報</span></a>
+      <div class="body">
+        <h3><a href="https://www.newmobilelife.com/2026/12/01/whatsapp-drops-support-older-iphones/" target="_blank" rel="noopener">WhatsApp終止支援舊款iPhone　呼籲用戶更新以防範惡意軟件</a></h3>
+        <p>WhatsApp已正式結束對運行較舊iOS版本iPhone的支援，最低系統要求由iOS 15.1提升至iOS 15.5。受影響型號包括iPhone 6s、6s Plus、第一代iPhone SE、iPhone 7及7 Plus，無法升級的裝置將不能再使用。</p>
+        <div class="meta"><span>流動日報</span><span class="time">11-30 18:44</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://www.newmobilelife.com/2026/11/30/windows-hello-pin-brute-force/" target="_blank" rel="noopener"><img src="img/20261201/85229ab15849.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📱</div><div class=\'src\'>流動日報</div>';" />
+        <span class="badge">流動日報</span></a>
+      <div class="body">
+        <h3><a href="https://www.newmobilelife.com/2026/11/30/windows-hello-pin-brute-force/" target="_blank" rel="noopener">Windows Hello 4位數字密碼40小時可破　德國大學示範繞過TPM鎖定</a></h3>
+        <p>德國柏林工業大學研究團隊示範透過硬件攻擊繞過Windows Hello與BitLocker的PIN鎖定機制：4位數字PIN在最壞情況下的破解時間可由69日縮短至40小時，原因是fTPM鎖定計數可被電壓毛刺攻擊倒帶。</p>
+        <div class="meta"><span>流動日報</span><span class="time">11-30 11:31</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="https://www.eprice.com.hk/mobile/talk/4527/228447/1" target="_blank" rel="noopener"><div class="emo">📱</div><div class="src">ePrice.HK 綜合新聞</div>
+        <span class="badge">ePrice.HK 綜合新聞</span></a>
+      <div class="body">
+        <h3><a href="https://www.eprice.com.hk/mobile/talk/4527/228447/1" target="_blank" rel="noopener">REDMAGIC紅魔12 Pro香港行貨$7,999起　185Hz無孔螢幕配8,400mAh電池</a></h3>
+        <p>紅魔12 Pro國際版已在香港發售，2000Fun售價由$7,999起。賣點包括將自拍鏡頭藏於螢幕下的無孔螢幕、185Hz刷新率、8,400mAh電池，以及機側520Hz觸控肩鍵，方便玩家用食指操作。</p>
+        <div class="meta"><span>ePrice.HK 綜合新聞</span><span class="time">11-30 20:42</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="http://phone.cnmo.com/news/823602.html" target="_blank" rel="noopener"><div class="emo">📱</div><div class="src">CNMO科技-最新資訊</div>
+        <span class="badge">CNMO科技-最新資訊</span></a>
+      <div class="body">
+        <h3><a href="http://phone.cnmo.com/news/823602.html" target="_blank" rel="noopener">三星One UI 10或迎重大改版　有望採用「流體AI」新設計</a></h3>
+        <p>據外媒報道，三星One UI 10預計明年第三季隨Galaxy Z Fold 9系列一同發佈。One UI 9.5代碼中的線索顯示三星將繼續沿用「One UI」名稱，而非改稱「Galaxy OS」；官方一段「流體AI設計系統」影片可能暗藏新設計線索。</p>
+        <div class="meta"><span>CNMO科技-最新資訊</span><span class="time">11-30 22:46</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="http://phone.cnmo.com/news/823579.html" target="_blank" rel="noopener"><div class="emo">📱</div><div class="src">CNMO科技-最新資訊</div>
+        <span class="badge">CNMO科技-最新資訊</span></a>
+      <div class="body">
+        <h3><a href="http://phone.cnmo.com/news/823579.html" target="_blank" rel="noopener">華為Mate 90系列累計銷量逼近百萬台！上市僅兩個月</a></h3>
+        <p>截至第47周（11月16日至22日），華為Mate 90系列國內累計激活銷量約98.25萬台。該系列10月1日開售，上市不足兩個月累計激活量已接近100萬台，兩周內增加約16.06萬台。</p>
+        <div class="meta"><span>CNMO科技-最新資訊</span><span class="time">11-30 17:11</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://post.smzdm.com/p/aggoz4m7/" target="_blank" rel="noopener"><img src="img/20261201/56f928f97eba.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📱</div><div class=\'src\'>原創頻道&gt;&gt;什麼值得買</div>';" />
+        <span class="badge">原創頻道&gt;&gt;什麼值得買</span></a>
+      <div class="body">
+        <h3><a href="https://post.smzdm.com/p/aggoz4m7/" target="_blank" rel="noopener">32G記憶體貴過CPU　DIY黨開始自己砌記憶體條</a></h3>
+        <p>記憶體價格高企：32G DDR5套條掛到3,789元人民幣，貴過9800X3D處理器的2,591元；華強北16G DDR5單條由去年450元升至1,400至1,600元。有DIY玩家開始自行組裝記憶體條，現貨價卻已先回落。</p>
+        <div class="meta"><span>原創頻道&gt;&gt;什麼值得買</span><span class="time">12-01 08:40</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://agirls.aotter.net/post/65421" target="_blank" rel="noopener"><img src="img/20261201/5ff0ffaee320.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📱</div><div class=\'src\'>電獺少女</div>';" />
+        <span class="badge">電獺少女</span></a>
+      <div class="body">
+        <h3><a href="https://agirls.aotter.net/post/65421" target="_blank" rel="noopener">Gmail明年1月要砍3個功能！用Gmail管Yahoo、Outlook的人要注意了</a></h3>
+        <p>習慣把Yahoo、Outlook的信收進Gmail、再用Gmail作統一寄信介面的用家要留意：Gmail明年1月將取消3個功能，相關收發整合做法要換個使用方法。</p>
+        <div class="meta"><span>電獺少女</span><span class="time">11-30 12:40</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://www.newmobilelife.com/2026/11/30/xiaomi-ai-glasses-2-launch/" target="_blank" rel="noopener"><img src="img/20261201/5f0d9297361e.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>📱</div><div class=\'src\'>流動日報</div>';" />
+        <span class="badge">流動日報</span></a>
+      <div class="body">
+        <h3><a href="https://www.newmobilelife.com/2026/11/30/xiaomi-ai-glasses-2-launch/" target="_blank" rel="noopener">小米AI眼鏡2代傳12月中登場　首次加入顯示屏版本</a></h3>
+        <p>據《科創板日報》報道，小米計劃12月中發表第二代AI眼鏡，與小米18標準版同場亮相，並預計發佈當日開售；消息指新產品共三款，其中一款首度配備顯示屏，是小米眼鏡首次加入顯示功能。</p>
+        <div class="meta"><span>流動日報</span><span class="time">11-29 22:16</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="cat" id="AI">
+  <div class="cat-head"><h2>🤖 AI</h2><span class="count">13 條</span><span class="bar"></span></div>
+  <div class="grid">
+    <article class="card">
+      <a class="thumb ph" href="https://readhub.cn/topic/8yUcJSqm1pt" target="_blank" rel="noopener"><div class="emo">🤖</div><div class="src">Readhub</div>
+        <span class="badge">Readhub</span></a>
+      <div class="body">
+        <h3><a href="https://readhub.cn/topic/8yUcJSqm1pt" target="_blank" rel="noopener">Anthropic發佈格密碼學研究論文　稱尚未對現實安全系統構成威脅</a></h3>
+        <p>Anthropic發佈一系列格密碼學理論研究論文，相關成果由未公開的Claude模型輔助發現。研究提出一種量子算法，理論上可更快解決部分結構化格問題，但僅適用於遠大於現實應用的密鑰規模，對現行密鑰規模反而更慢，無法對已廣泛部署的安全系統構成實際威脅。</p>
+        <div class="meta"><span>Readhub</span><span class="time">11-30 23:20</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://hk.news.yahoo.com/anthropic-%E6%8A%BC%E5%BE%8C%E6%96%B0-%E4%BB%A3%E6%A8%A1%E5%9E%8B%E9%A0%90%E8%A8%93%E7%B7%B4%E8%87%B3-1-%E6%9C%88-221356436.html" target="_blank" rel="noopener"><img src="img/20261201/35f5623a49d7.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>🤖</div><div class=\'src\'>Yahoo! 新聞 - 港聞</div>';" />
+        <span class="badge">Yahoo! 新聞 - 港聞</span></a>
+      <div class="body">
+        <h3><a href="https://hk.news.yahoo.com/anthropic-%E6%8A%BC%E5%BE%8C%E6%96%B0-%E4%BB%A3%E6%A8%A1%E5%9E%8B%E9%A0%90%E8%A8%93%E7%B7%B4%E8%87%B3-1-%E6%9C%88-221356436.html" target="_blank" rel="noopener">Anthropic押後新一代模型預訓練至1月　試行14天自我約束期</a></h3>
+        <p>Anthropic行政總裁Dario Amodei宣布，把下一代模型的預訓練押後至少六星期至1月，以爭取時間加強模型權重保安和提升對齊品質，並提出五項前沿AI立法原則，主張限制模型自我改進的速度。</p>
+        <div class="meta"><span>Yahoo! 新聞 - 港聞</span><span class="time">12-01 06:13</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://mp.weixin.qq.com/s/XI_gXO_3xQfN45CIhQ1a4A" target="_blank" rel="noopener"><img src="img/20261201/dcfc2be97984.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>🤖</div><div class=\'src\'>微信公眾號-機器之心</div>';" />
+        <span class="badge">微信公眾號-機器之心</span></a>
+      <div class="body">
+        <h3><a href="https://mp.weixin.qq.com/s/XI_gXO_3xQfN45CIhQ1a4A" target="_blank" rel="noopener">馬斯克也聽說了：AI疑似攻破RSA　21位密碼學大牛緊急集結</a></h3>
+        <p>馬斯克稱聽聞AI破解RSA-2048，密碼學界表示現時並無公開證據；21位頂級密碼學家已公開組成應急評估小組，應對AI破解加密技術的風險，Anthropic亦發表相關格密碼學研究論文回應。</p>
+        <div class="meta"><span>微信公眾號-機器之心</span><span class="time"></span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="https://readhub.cn/topic/8yToIMNKzKu" target="_blank" rel="noopener"><div class="emo">🤖</div><div class="src">Readhub</div>
+        <span class="badge">Readhub</span></a>
+      <div class="body">
+        <h3><a href="https://readhub.cn/topic/8yToIMNKzKu" target="_blank" rel="noopener">DeepSeek招聘AI Agent方向實習生及全職員工</a></h3>
+        <p>DeepSeek官網招聘信息顯示，面向辦公Agent與Computer Use Agent團隊招聘實習及全職人員，工作地點為杭州或北京。崗位要求具備主流AI Agent深度使用經驗，精通提示工程與Vibe Coding，並理解模型訓練原理。</p>
+        <div class="meta"><span>Readhub</span><span class="time">11-30 18:43</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="https://www.technice.com.tw/issues/semicon/332466/" target="_blank" rel="noopener"><div class="emo">🤖</div><div class="src">AI人工智慧 – 科技島-掌握科技新聞、科技職場最新資訊</div>
+        <span class="badge">AI人工智慧 – 科技島-掌握科技新聞、科技職場最新資訊</span></a>
+      <div class="body">
+        <h3><a href="https://www.technice.com.tw/issues/semicon/332466/" target="_blank" rel="noopener">AI需求推升台灣經濟成長率至13.28%　創近48年新高</a></h3>
+        <p>AI需求持續強勁，帶動台灣半導體及科技產品出口成長；行政院主計總處最新預測，2026年台灣經濟成長率將達13.28%，高於8月預估的11.05%，有望創下1978年以來、近48年的最高成長紀錄。</p>
+        <div class="meta"><span>AI人工智慧 – 科技島-掌握科技新聞、科技職場最新資訊</span><span class="time">11-30 03:00</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://technow.com.hk/article/2026/12/1075902/" target="_blank" rel="noopener"><img src="img/20261201/fddb4be87cf6.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>🤖</div><div class=\'src\'>當代科技 TechNow</div>';" />
+        <span class="badge">當代科技 TechNow</span></a>
+      <div class="body">
+        <h3><a href="https://technow.com.hk/article/2026/12/1075902/" target="_blank" rel="noopener">Google Antigravity升級AI Agent開發模式　動態協調Gemini 4三旗艦模型快19%</a></h3>
+        <p>Google DeepMind旗下開發者平台Google Antigravity迎來重大架構升級，全面整合Gemini 4 Neon、Hydrogen及Carbon三款前沿模型，並推出Orchestrator、/swarm多智能體協作與Remote Agents等全新Agent功能；複雜程式開發任務提速19%、節省24%配額。</p>
+        <div class="meta"><span>當代科技 TechNow</span><span class="time">12-01 01:30</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://technow.com.hk/article/2026/11/1075737/" target="_blank" rel="noopener"><img src="img/20261201/41119361867d.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>🤖</div><div class=\'src\'>當代科技 TechNow</div>';" />
+        <span class="badge">當代科技 TechNow</span></a>
+      <div class="body">
+        <h3><a href="https://technow.com.hk/article/2026/11/1075737/" target="_blank" rel="noopener">騰訊發佈Hy3D 3.6生成式AI模型　強化高模結構與PBR材質</a></h3>
+        <p>騰訊正式推出最新3D資產生成AI模型Hy3D 3.6，主打高面數模型幾何結構與PBR物理渲染材質貼圖的顯著提升，重點解決以往AI生成3D資產時表面噪點多、部件模糊的痛點，全球下載已破653萬次。</p>
+        <div class="meta"><span>當代科技 TechNow</span><span class="time">11-30 16:59</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb ph" href="http://ai.cnmo.com/news/823562.html" target="_blank" rel="noopener"><div class="emo">🤖</div><div class="src">CNMO科技-最新資訊</div>
+        <span class="badge">CNMO科技-最新資訊</span></a>
+      <div class="body">
+        <h3><a href="http://ai.cnmo.com/news/823562.html" target="_blank" rel="noopener">千問發佈Qwen-Audio-3.1-Live語音模型　支援實時對話</a></h3>
+        <p>千問發佈Qwen-Audio-3.1-Live實時語音模型，支援實時語音對話、打斷交互以及任務執行，能在用戶說話的同時持續接收新的語音信息，並根據對話變化調整後續輸出；已上線千問AI平台並提供API服務。</p>
+        <div class="meta"><span>CNMO科技-最新資訊</span><span class="time">11-30 15:28</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://mp.weixin.qq.com/s/enLPDLvtaoLZh2O866AjtA" target="_blank" rel="noopener"><img src="img/20261201/6b4f59f77426.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>🤖</div><div class=\'src\'>微信公眾號-機器之心</div>';" />
+        <span class="badge">微信公眾號-機器之心</span></a>
+      <div class="body">
+        <h3><a href="https://mp.weixin.qq.com/s/enLPDLvtaoLZh2O866AjtA" target="_blank" rel="noopener">智源發佈原生具身世界系統悟界·Innata-0</a></h3>
+        <p>智源發佈原生具身世界系統悟界·Innata-0，探討具身智能的落地路徑，為具身智能邁向規模化應用提供新方向。</p>
+        <div class="meta"><span>微信公眾號-機器之心</span><span class="time"></span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://hk.news.yahoo.com/gemini-%E8%A8%82%E9%96%B1%E7%B6%93%E7%AC%AC%E4%B8%89%E6%96%B9%E7%B7%A8%E7%A8%8B%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8-%E6%88%96%E8%87%B4%E6%95%B4%E5%80%8B-google-%E5%B8%B3%E6%88%B6%E8%A2%AB%E5%B0%81-072725752.html" target="_blank" rel="noopener"><img src="img/20261201/b84e7aedd295.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>🤖</div><div class=\'src\'>Yahoo! 新聞 - 港聞</div>';" />
+        <span class="badge">Yahoo! 新聞 - 港聞</span></a>
+      <div class="body">
+        <h3><a href="https://hk.news.yahoo.com/gemini-%E8%A8%82%E9%96%B1%E7%B6%93%E7%AC%AC%E4%B8%89%E6%96%B9%E7%B7%A8%E7%A8%8B%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8-%E6%88%96%E8%87%B4%E6%95%B4%E5%80%8B-google-%E5%B8%B3%E6%88%B6%E8%A2%AB%E5%B0%81-072725752.html" target="_blank" rel="noopener">以Gemini使用第三方編程工具或致整個Google帳戶被封　DeepMind著手修復</a></h3>
+        <p>多名開發者在X報告，將付費Gemini或Google AI訂閱接駁至OpenCode、T3Code等第三方編程工具後，整個Google帳戶被停用，連Gmail、Google Drive及所有綁定該登入的服務亦一併被鎖。DeepMind已著手修復。</p>
+        <div class="meta"><span>Yahoo! 新聞 - 港聞</span><span class="time">11-30 15:27</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://technow.com.hk/media/2026/11/1075726/" target="_blank" rel="noopener"><img src="img/20261201/64a944dff2af.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>🤖</div><div class=\'src\'>當代科技 TechNow</div>';" />
+        <span class="badge">當代科技 TechNow</span></a>
+      <div class="body">
+        <h3><a href="https://technow.com.hk/media/2026/11/1075726/" target="_blank" rel="noopener">AI代理監控評測失真　攻擊升級漏檔率可達23%</a></h3>
+        <p>英國AI Security Institute發表研究指出，AI公司測試AI代理安全監控系統時普遍以人工合成的攻擊紀錄做評測，結果極度取決於攻擊紀錄如何產生；以OpenAI曾在生產環境使用的GPT-5.4監控做案例，同一套監控在不同攻擊政策下的漏檔率由0%至23%不等。</p>
+        <div class="meta"><span>當代科技 TechNow</span><span class="time">11-30 11:30</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://technow.com.hk/media/2026/11/1075725/" target="_blank" rel="noopener"><img src="img/20261201/77cf20c71a4c.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>🤖</div><div class=\'src\'>當代科技 TechNow</div>';" />
+        <span class="badge">當代科技 TechNow</span></a>
+      <div class="body">
+        <h3><a href="https://technow.com.hk/media/2026/11/1075725/" target="_blank" rel="noopener">AI熱潮推高光網絡設備價格五成　交貨期最長18個月</a></h3>
+        <p>網絡營運商RETN發佈報告指出，AI基建熱潮正推高光網絡設備價格並大幅拉長交貨期：光網絡設備價格自2026年初以來上升約50%，以往約3個月的交貨期已延至12至15個月，部分訂單更長達18個月。</p>
+        <div class="meta"><span>當代科技 TechNow</span><span class="time">11-30 11:20</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://mp.weixin.qq.com/s/avLtB1Trd45oFQJrOfsYjw" target="_blank" rel="noopener"><img src="img/20261201/a8a0ee31d196.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.parentNode;t.classList.add('ph');t.innerHTML='<div class=\'emo\'>🤖</div><div class=\'src\'>微信公眾號-新智元</div>';" />
+        <span class="badge">微信公眾號-新智元</span></a>
+      <div class="body">
+        <h3><a href="https://mp.weixin.qq.com/s/avLtB1Trd45oFQJrOfsYjw" target="_blank" rel="noopener">小鵬機械人拎咪開場　巴黎過招FSD！「超級大腦」蒸餾上車</a></h3>
+        <p>小鵬機械人在巴黎亮相，展示「超級大腦」蒸餾上車的進展，與特斯拉FSD同場較量；機械人更拎咪開場，成為發佈會焦點，反映具身智能與自動駕駛技術正加速交匯。</p>
+        <div class="meta"><span>微信公眾號-新智元</span><span class="time"></span></div>
+      </div>
+    </article>
+  </div>
+</section>
+  <footer>
+    消息源：范生 Feedly 訂閱（新聞／財經／投資博客／3C／AI）經 RSS 直接抓取，不經 Feedly 登入。<br>
+    部分來源（SCMP／明報／hket／Yahoo Finance／部分 blogspot 博客）喺本環境未能直接抓取，已盡量由其他來源補足。<br>
+    圖片版權屬原文網站所有，只作摘要配圖。<a href="archive.html">← 往期存檔</a>
+  </footer>
+</div>
+</body>
+</html>
